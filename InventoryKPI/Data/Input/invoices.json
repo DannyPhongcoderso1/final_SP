@@ -1,0 +1,23 @@
+[
+  {
+    "invoiceId": "INV-001",
+    "productId": "P001",
+    "quantity": 60,
+    "unitPrice": 8.50,
+    "invoiceDate": "2026-01-05T11:00:00"
+  },
+  {
+    "invoiceId": "INV-002",
+    "productId": "P002",
+    "quantity": 30,
+    "unitPrice": 18.00,
+    "invoiceDate": "2026-01-06T15:45:00"
+  },
+  {
+    "invoiceId": "INV-003",
+    "productId": "P001",
+    "quantity": 50,
+    "unitPrice": 8.75,
+    "invoiceDate": "2026-01-15T16:20:00"
+  }
+]

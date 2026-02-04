@@ -1,0 +1,23 @@
+[
+  {
+    "orderId": "PO-001",
+    "productId": "P001",
+    "quantity": 100,
+    "unitCost": 5.50,
+    "purchaseDate": "2026-01-01T09:00:00"
+  },
+  {
+    "orderId": "PO-002",
+    "productId": "P002",
+    "quantity": 50,
+    "unitCost": 12.00,
+    "purchaseDate": "2026-01-02T10:30:00"
+  },
+  {
+    "orderId": "PO-003",
+    "productId": "P001",
+    "quantity": 40,
+    "unitCost": 5.75,
+    "purchaseDate": "2026-01-10T14:00:00"
+  }
+]
