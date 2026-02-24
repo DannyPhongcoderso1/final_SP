@@ -18,6 +18,7 @@ public class ProductKpiState
     }
 
     public int CurrentStock => TotalPurchased - TotalSold;
+    public bool IsOutOfStock => CurrentStock <= 0;
 
     public void AddPurchase(int quantity, decimal unitCost, DateTime purchaseDate)
     {
